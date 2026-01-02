@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Funtown Studio brings imagination to life with creative design, animation, and storytelling. Explore our work and bring your vision to reality!">
+
+    <title>Funtown Studio | Design & Development Studio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-outline"></div>
+    </div>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-text">
+                <span class="loader-word">Funtown</span>
+                <span class="loader-word">Studio</span>
+            </div>
+            <div class="loader-progress">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="/" class="nav-logo magnetic-element">
+                <span class="logo-text">Funtown</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#works" class="nav-link magnetic-element" data-text="Our work">Our work</a>
+                <a href="#about" class="nav-link magnetic-element" data-text="About us">About us</a>
+                <a href="#blog" class="nav-link magnetic-element" data-text="Blog">Blog</a>
+            </div>
+
+            <a href="#contact" class="nav-cta magnetic-element">
+                <span class="btn-text">Let's talk!</span>
+                <span class="btn-icon">→</span>
+            </a>
+
+            <button class="nav-toggle magnetic-element" id="nav-toggle" aria-label="Toggle menu">
+                <span class="toggle-line"></span>
+                <span class="toggle-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-content">
+            <a href="#works" class="mobile-link">Our work</a>
+            <a href="#about" class="mobile-link">About us</a>
+            <a href="#blog" class="mobile-link">Blog</a>
+            <a href="#contact" class="mobile-link cta">Let's talk!</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-grain"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-eyebrow">
+                <span class="eyebrow-line"></span>
+                <span class="eyebrow-text">Design & Development Studio</span>
+            </div>
+
+            <h1 class="hero-title">
+                <span class="title-line">
+                    <span class="word">We</span>
+                    <span class="word">craft</span>
+                    <span class="word">custom</span>
+                </span>
+                <span class="title-line">
+                    <span class="word">design</span>
+                    <span class="word">solutions</span>
+                    <span class="word">that</span>
+                </span>
+                <span class="title-line">
+                    <span class="word">help</span>
+                    <span class="word">you</span>
+                    <span class="word accent">drive</span>
+                    <span class="word accent">change.</span>
+                </span>
+            </h1>
+
+            <p class="hero-description reveal-text">
+                Empowering tech companies with innovative design solutions, enabling them to drive impactful change.
+            </p>
+
+            <div class="hero-cta">
+                <a href="#works" class="btn-primary magnetic-element">
+                    <span class="btn-text">View our work</span>
+                    <span class="btn-arrow">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </span>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-scroll">
+            <span class="scroll-text">Scroll to explore</span>
+            <div class="scroll-indicator">
+                <span class="scroll-dot"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Marquee Section -->
+    <section class="marquee-section">
+        <div class="marquee">
+            <div class="marquee-content">
+                <span class="marquee-item">Identity</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Experience</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Design</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Development</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Identity</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Experience</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Design</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Development</span>
+                <span class="marquee-separator">✦</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Works Section -->
+    <section class="works" id="works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal-up">Featured Work</span>
+                <h2 class="section-title reveal-up">
+                    <span class="word">Selected</span>
+                    <span class="word">Projects</span>
+                </h2>
+            </div>
+
+            <div class="works-grid">
+                <!-- Project 1 -->
+                <article class="work-card" data-project="1">
+                    <a href="#" class="work-link">
+                        <div class="work-image-wrapper">
+                            <div class="work-image"
+                                style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                            <div class="work-overlay">
+                                <span class="work-view">View Project</span>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-meta">
+                                <span class="work-number">01/03</span>
+                                <div class="work-tags">
+                                    <span class="tag">Illustration</span>
+                                    <span class="tag">Brand Development</span>
+                                    <span class="tag">Web Design</span>
+                                </div>
+                            </div>
+                            <h3 class="work-title">Into Margin</h3>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="work-card" data-project="2">
+                    <a href="#" class="work-link">
+                        <div class="work-image-wrapper">
+                            <div class="work-image"
+                                style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                            <div class="work-overlay">
+                                <span class="work-view">View Project</span>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-meta">
+                                <span class="work-number">02/03</span>
+                                <div class="work-tags">
+                                    <span class="tag">Website Design</span>
+                                    <span class="tag">Shopify</span>
+                                    <span class="tag">Paid Ads</span>
+                                </div>
+                            </div>
+                            <h3 class="work-title">Oiwhite</h3>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="work-card" data-project="3">
+                    <a href="#" class="work-link">
+                        <div class="work-image-wrapper">
+                            <div class="work-image"
+                                style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                            <div class="work-overlay">
+                                <span class="work-view">View Project</span>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-meta">
+                                <span class="work-number">03/03</span>
+                                <div class="work-tags">
+                                    <span class="tag">Logo Design</span>
+                                    <span class="tag">Branding</span>
+                                    <span class="tag">UI/UX Design</span>
+                                </div>
+                            </div>
+                            <h3 class="work-title">Moodtalk</h3>
+                        </div>
+                    </a>
+                </article>
+            </div>
+
+            <div class="works-cta reveal-up">
+                <a href="#" class="btn-secondary magnetic-element">
+                    <span class="btn-text">View all projects</span>
+                    <span class="btn-arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal-up">What we do</span>
+                <h2 class="section-title reveal-up">
+                    <span class="word">Our</span>
+                    <span class="word">Services</span>
+                </h2>
+            </div>
+
+            <div class="services-accordion">
+                <!-- Service 1 -->
+                <div class="service-item" data-service="1">
+                    <button class="service-header">
+                        <div class="service-title-wrapper">
+                            <span class="service-number">01</span>
+                            <h3 class="service-title">Identity.</h3>
+                        </div>
+                        <div class="service-toggle">
+                            <span class="toggle-icon"></span>
+                        </div>
+                    </button>
+                    <div class="service-content">
+                        <p class="service-description">
+                            Creating a strong brand identity helps your business stand out and connect with your
+                            audience. Our services focus on understanding your core values and making sure they come
+                            through clearly.
+                        </p>
+                        <ul class="service-list">
+                            <li>Logo Design</li>
+                            <li>Corporate Identity</li>
+                            <li>Pitch Decks and Presentations</li>
+                            <li>Social Media Assets</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-item" data-service="2">
+                    <button class="service-header">
+                        <div class="service-title-wrapper">
+                            <span class="service-number">02</span>
+                            <h3 class="service-title">Experience.</h3>
+                        </div>
+                        <div class="service-toggle">
+                            <span class="toggle-icon"></span>
+                        </div>
+                    </button>
+                    <div class="service-content">
+                        <p class="service-description">
+                            Our UX services focus on understanding user needs and behaviours to create interfaces that
+                            are easy to navigate and use. We collaborate with you to ensure the user experience aligns
+                            with your business goals.
+                        </p>
+                        <ul class="service-list">
+                            <li>User Research</li>
+                            <li>Wireframing and Prototyping</li>
+                            <li>User Testing</li>
+                            <li>Interaction Design</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-item" data-service="3">
+                    <button class="service-header">
+                        <div class="service-title-wrapper">
+                            <span class="service-number">03</span>
+                            <h3 class="service-title">Design.</h3>
+                        </div>
+                        <div class="service-toggle">
+                            <span class="toggle-icon"></span>
+                        </div>
+                    </button>
+                    <div class="service-content">
+                        <p class="service-description">
+                            Our UI services aim to create designs that are not only attractive but also functional. We
+                            work on making sure every visual element supports the overall user experience and is
+                            consistent with your brand identity.
+                        </p>
+                        <ul class="service-list">
+                            <li>Visual Design</li>
+                            <li>Style Guides</li>
+                            <li>Responsive Design</li>
+                            <li>Design Systems</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-item" data-service="4">
+                    <button class="service-header">
+                        <div class="service-title-wrapper">
+                            <span class="service-number">04</span>
+                            <h3 class="service-title">Development.</h3>
+                        </div>
+                        <div class="service-toggle">
+                            <span class="toggle-icon"></span>
+                        </div>
+                    </button>
+                    <div class="service-content">
+                        <p class="service-description">
+                            Bringing your designs to life requires skilled front-end development. Our team focuses on
+                            building websites and applications that are fast, responsive, and accessible.
+                        </p>
+                        <ul class="service-list">
+                            <li>Website Development</li>
+                            <li>Responsive Design & Development</li>
+                            <li>Performance Optimization</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-label reveal-up">About us</span>
+                    <h2 class="about-title reveal-up">
+                        On a mission to craft thoughtful brands and whip up products so unforgettable, they'll stick in
+                        your brain like a song.
+                    </h2>
+                    <p class="about-description reveal-up">
+                        We believe in creating not just beautiful products, but bold experiences that ignite
+                        imaginations and leave a lasting impression worth sharing with the world!
+                    </p>
+                    <a href="#" class="btn-secondary magnetic-element reveal-up">
+                        <span class="btn-text">Learn more about us</span>
+                        <span class="btn-arrow">→</span>
+                    </a>
+                </div>
+
+                <div class="about-values">
+                    <div class="value-card reveal-up">
+                        <span class="value-number">01</span>
+                        <h4 class="value-title">Masterful excellence</h4>
+                        <p class="value-desc">We're nerds for our craft, driven by a passion for turning every project
+                            into a masterpiece.</p>
+                    </div>
+                    <div class="value-card reveal-up">
+                        <span class="value-number">02</span>
+                        <h4 class="value-title">Innovation champions</h4>
+                        <p class="value-desc">We leverage new technology and assemble super teams to tackle challenges
+                            head-on.</p>
+                    </div>
+                    <div class="value-card reveal-up">
+                        <span class="value-number">03</span>
+                        <h4 class="value-title">Joyful professionalism</h4>
+                        <p class="value-desc">We know when to play and when to buckle down, creating a motivating and
+                            fun workplace.</p>
+                    </div>
+                    <div class="value-card reveal-up">
+                        <span class="value-number">04</span>
+                        <h4 class="value-title">Reliable magic makers</h4>
+                        <p class="value-desc">We hit deadlines with precision, delivering quality results that
+                            consistently exceed expectations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog" id="blog">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-header-left">
+                    <span class="section-label reveal-up">The blog</span>
+                    <h2 class="section-title reveal-up">
+                        <span class="word">Our</span>
+                        <span class="word">latest</span>
+                        <span class="word">intel.</span>
+                    </h2>
+                </div>
+                <a href="#" class="btn-secondary magnetic-element reveal-up">
+                    <span class="btn-text">See all</span>
+                    <span class="btn-arrow">→</span>
+                </a>
+            </div>
+
+            <div class="blog-grid">
+                <article class="blog-card reveal-up">
+                    <a href="#" class="blog-link">
+                        <div class="blog-image-wrapper">
+                            <div class="blog-image"
+                                style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-date">August 16, 2024</span>
+                            <h3 class="blog-title">Inclusive Design: Creating Accessibility for Everyone</h3>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="blog-card reveal-up">
+                    <a href="#" class="blog-link">
+                        <div class="blog-image-wrapper">
+                            <div class="blog-image"
+                                style="background: linear-gradient(135deg, #d299c2 0%, #fef9d7 100%);"></div>
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-date">August 16, 2024</span>
+                            <h3 class="blog-title">Visual Storytelling: Designing Narratives that Engage</h3>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="blog-card reveal-up">
+                    <a href="#" class="blog-link">
+                        <div class="blog-image-wrapper">
+                            <div class="blog-image"
+                                style="background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);"></div>
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-date">November 5, 2024</span>
+                            <h3 class="blog-title">5 Secrets to Designing a Highly Interactive Landing Page</h3>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="testimonials-wrapper">
+                <div class="testimonials-slider" id="testimonials-slider">
+                    <div class="testimonial-slide active">
+                        <blockquote class="testimonial-quote">
+                            "Funtown has become a seamless extension of our own team. Creative and innovative to the
+                            core, Catherine and her team have shown an unmatched passion in helping us grow to be the
+                            best version of ourselves."
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <span class="author-name">Daniel Bruneau</span>
+                                <span class="author-role">CEO, Experience Foundry</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <blockquote class="testimonial-quote">
+                            "I love to work with the Funtown team because of their creativity, reliability and how they
+                            are as people. I always think twice to recommend funtown when I get a request from my
+                            network for a great creative agency."
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <span class="author-name">Loris Niederberger</span>
+                                <span class="author-role">CEO, Moodtalk</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <blockquote class="testimonial-quote">
+                            "I am thrilled to share my experience working with Catherine, an exceptional UX designer who
+                            has been an invaluable asset to our team. Her talent for understanding and bringing our
+                            ideas to life is unparalleled."
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <span class="author-name">John Howerton</span>
+                                <span class="author-role">Co-Founder, Cord Analytics</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <blockquote class="testimonial-quote">
+                            "Funtown Studios supported us in the customization of our webshop and created compelling
+                            advertising materials for our socials and performance marketing initiatives. I highly
+                            recommend Funtown Studios to anyone."
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <span class="author-name">David Wipraechtiger</span>
+                                <span class="author-role">Co-Founder, Oiwhite</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonials-nav">
+                    <button class="testimonial-dot active" data-slide="0" aria-label="Testimonial 1"></button>
+                    <button class="testimonial-dot" data-slide="1" aria-label="Testimonial 2"></button>
+                    <button class="testimonial-dot" data-slide="2" aria-label="Testimonial 3"></button>
+                    <button class="testimonial-dot" data-slide="3" aria-label="Testimonial 4"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2 class="contact-title reveal-up">
+                    <span class="word">Crafting</span>
+                    <span class="word">bold</span>
+                    <span class="word">design</span>
+                    <span class="word">experiences.</span>
+                </h2>
+                <a href="mailto:hello@funtownstudio.com" class="contact-cta magnetic-element reveal-up">
+                    <span class="cta-text">Let's talk!</span>
+                    <span class="cta-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <a href="mailto:hello@funtownstudio.com"
+                        class="footer-email magnetic-element">hello@funtownstudio.com</a>
+                </div>
+
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/company/funtown-studio/" target="_blank"
+                        class="social-link magnetic-element">LinkedIn</a>
+                    <a href="https://www.instagram.com/funtownstudio" target="_blank"
+                        class="social-link magnetic-element">Instagram</a>
+                    <a href="https://www.behance.net/funtown-studio" target="_blank"
+                        class="social-link magnetic-element">Behance</a>
+                    <a href="https://dribbble.com/FuntownStudio" target="_blank"
+                        class="social-link magnetic-element">Dribbble</a>
+                </div>
+
+                <div class="footer-bottom">
+                    <span class="footer-copy">© 2024 Funtown Studio. All rights reserved.</span>
+                    <button class="back-to-top magnetic-element" id="back-to-top">
+                        <span class="btt-text">Back to top</span>
+                        <span class="btt-icon">↑</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
